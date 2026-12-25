@@ -46,26 +46,19 @@
               class="nav navbar-nav me-auto d-flex flex-row justify-content-evenly w-100"
             >
               <li class="nav-item">
-                <a class="nav-link active fg-black" aria-current="page" href="#"
+                <a class="nav-link active fg-black" aria-current="page" href="index.html"
                   >Home</a
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link fg-black" href="#">Menu</a>
+                <a class="nav-link fg-black" href="menu.html">Menu</a>
               </li>
               <li class="nav-item">
-                <button
-                  class="nav-link fg-black"
-                  type="button"
-                  data-bs-toggle="menu"
-                  aria-expanded="false"
-                >
-                  Store Locator
-                </button>
+                <a class="nav-link fg-black" href="Opening Hours.html">Opening Hours</a>
               </li>
 
               <li class="nav-item">
-                <button class="nav-link fg-black">Favourites</button>
+                <a class="nav-link fg-black" href="contact.html">Contact</a>
               </li>
             </ul>
           </div>
@@ -237,14 +230,21 @@
     </div>
   </body>
   <footer>
-    <div class="grid text-center" style="grid-template-columns: 2fr 1fr 1fr;">
-  <div>
-    <h1 class="my-10 align-content-start">Contact Us For Support</h1>
-
-  </div>
-  <div>Column (1fr)</div>
-  <div>Column (1fr)</div>
-    </div>
+    <div class="grid-col-12 tablet:grid-col-6 desktop:grid-col-4 margin-bottom-5 padding-right-0 tablet:padding-right-2 margin-bottom-5 desktop:margin-bottom-0  color-spacesuit-white">
+					<h1 class="mx-8">Contact Us For More Information</h1>
+          <h3 class="mx-10">Fill The Form :</h3>
+          <form action="form-fill" class="mx-12 my-5">
+            <label for="Fname">First Name :</label>
+            <input type="text" id="Fname" name="Fname">
+            <label for="Lname">Last Name :</label>
+            <input type="text" id="Lname" name="Lname">
+            <br/>
+            <label for="tel" class="my-5 mx-2">Phone Number :</label>
+            <input type="tel" name="tel" id="tel">
+            <br/>
+            <input type="submit" value="Submit">
+          </form>
+				</div>
 
 
 
